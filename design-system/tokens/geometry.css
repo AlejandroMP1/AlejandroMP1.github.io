@@ -1,0 +1,11 @@
+:root{
+--radius-none:0px;--radius-xs:2px;--radius-pill:999px;
+--hairline:1px solid var(--border-hairline);
+--hairline-soft:1px solid var(--border-hairline-soft);
+--rule-strong:1px solid var(--border-strong);
+--marker-w:3px;--marker-w-lg:6px;
+--focus-ring:0 0 0 2px var(--white),0 0 0 3px var(--border-focus);
+--shadow-panel:0 1px 2px rgba(14,15,16,.04);
+--shadow-float:0 10px 28px rgba(14,15,16,.07);
+--blur-veil:saturate(120%) blur(10px)
+}

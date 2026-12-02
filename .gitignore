@@ -1,0 +1,5 @@
+# Only the public site goes to GitHub.
+classisly/
+.claude/
+dist/
+publish.ps1

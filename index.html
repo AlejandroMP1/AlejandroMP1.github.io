@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alejandro Montas — UX/UI &amp; Graphic Designer</title>
+<meta name="description" content="UX/UI and graphic designer. Product interfaces in Figma and Framer, brand identities in Illustrator and Photoshop.">
+<meta name="theme-color" content="#F2F3F4">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<!-- Link preview for LinkedIn, WhatsApp, Slack, email. publish.ps1 turns the
+     relative URLs below into absolute ones, which those services require. -->
+<link rel="canonical" href="https://alejandromp1.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alejandro Montas">
+<meta property="og:title" content="Alejandro Montas — UX/UI &amp; Graphic Designer">
+<meta property="og:description" content="Product interfaces and brand identities. Banking and fintech UX, Figma and Framer, brand design in Illustrator.">
+<meta property="og:url" content="https://alejandromp1.github.io/">
+<meta property="og:image" content="https://alejandromp1.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alejandro Montas — UX/UI and graphic designer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alejandromp1.github.io/assets/og-image.jpg">
+<link rel="stylesheet" href="design-system/styles.css">
+<link rel="stylesheet" href="styles.css">
+<script>
+  document.documentElement.classList.add("js");
+  // Sections start hidden for their entrance animation. If script.js never
+  // runs, show everything after 3s so the page is not left blank.
+  window.__revealFallback = setTimeout(function () {
+    document.documentElement.classList.add("no-reveal");
+  }, 3000);
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner" data-reveal>
+    <a href="#hero" class="brand" aria-label="Alejandro Montas, home" data-i18n-attr="aria-label:nav.home"><img src="assets/logo-mark.png" width="151" height="93" alt=""></a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary" data-i18n-attr="aria-label:nav.label">
+      <a href="#about" data-nav="about" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="#skills" data-nav="skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+      <a href="#work" data-nav="work" class="nav-link" data-i18n="nav.work">Work</a>
+      <a href="#process" data-nav="process" class="nav-link" data-i18n="nav.process">Process</a>
+      <a href="#cv" data-nav="cv" class="nav-link" data-i18n="nav.cv">CV</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="lang-option is-active" data-lang="en" aria-pressed="true" aria-label="English" lang="en">EN</button>
+        <button type="button" class="lang-option" data-lang="es" aria-pressed="false" aria-label="Español" lang="es">ES</button>
+      </div>
+      <a href="#contact" class="btn btn-solid btn-sm" data-i18n="nav.contact">Contact</a>
+      <button type="button" class="nav-burger" id="nav-burger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu" data-i18n-attr="aria-label:nav.menu">
+        <span class="icon icon-open" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></span>
+        <span class="icon icon-close" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="hero" data-reveal class="hero content" data-screen-label="Hero">
+    <span class="eyebrow" data-i18n="hero.eyebrow">UX/UI &amp; graphic design</span>
+    <h1 class="hero-name" data-i18n-html="hero.name">I&rsquo;m <strong>Alejandro Montas</strong><span class="visually-hidden">, UX/UI Designer</span></h1>
+    <div class="hero-grid">
+      <div class="hero-portrait">
+        <div class="tv" data-tv="load">
+          <img src="assets/portrait.jpg" width="480" height="480" alt="Portrait of Alejandro Montas" data-i18n-attr="alt:hero.portraitAlt">
+        </div>
+      </div>
+      <div class="hero-side">
+        <p class="hero-role" aria-hidden="true" data-i18n="hero.role">UX/UI Designer</p>
+        <p class="hero-copy" data-i18n="hero.copy">I design digital products and the brands around them — clear flows and calm interfaces in Figma and Framer, and identities that hold together from the logo to the packaging.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-solid btn-lg" data-i18n="hero.viewProjects">View projects</a>
+          <a href="https://www.linkedin.com/in/amontasp/" target="_blank" rel="noopener" class="btn btn-ghost">
+            LinkedIn
+            <span class="icon icon-sm" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule" data-reveal>
+
+  <section id="about" data-reveal class="section content" data-screen-label="About">
+    <div class="about-grid">
+      <div class="about-heading">
+        <span class="eyebrow" data-i18n="about.eyebrow">About</span>
+        <h2 class="section-title" data-i18n="about.title">Interfaces and identities, designed with the same care</h2>
+      </div>
+      <div class="about-body">
+        <p data-i18n="about.p1">Most of my product work is in banking and fintech: onboarding, transfers, dashboards, the small print. It is the kind of design where a misplaced label costs someone real money, so I spend most of my time on clarity — what the screen says, in what order, and what happens next.</p>
+        <p data-i18n="about.p2">I have a technical design degree and a graphic design background. I build interfaces in Figma and Framer, from flows to a design system engineering can rely on, and I design brand identities in Illustrator and Photoshop: logos, palettes, and the applications that carry them.</p>
+        <dl class="meta-list">
+          <div class="meta-row">
+            <dt data-i18n="about.focusLabel">Focus</dt>
+            <dd data-i18n="about.focus">UX/UI &amp; brand identity</dd>
+          </div>
+          <div class="meta-row">
+            <dt data-i18n="about.industryLabel">Industry</dt>
+            <dd data-i18n="about.industry">Banking &amp; fintech</dd>
+          </div>
+          <div class="meta-row">
+            <dt data-i18n="about.languagesLabel">Working languages</dt>
+            <dd>EN / ES</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule" data-reveal>
+
+  <section id="skills" data-reveal class="section content" data-screen-label="Skills">
+    <div class="skills-inner">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="skills.eyebrow">Skills &amp; tools</span>
+        <h2 class="section-title" data-i18n="skills.title">What I actually do all day</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="panel skill-card">
+          <div class="skill-card-title" data-i18n="skills.ux">UX/UI design</div>
+          <div class="tag-row">
+            <span class="tag" data-i18n="tag.userFlows">User flows</span>
+            <span class="tag" data-i18n="tag.wireframing">Wireframing</span>
+            <span class="tag" data-i18n="tag.uiDesign">UI design</span>
+            <span class="tag" data-i18n="tag.apps">Mobile &amp; web apps</span>
+            <span class="tag" data-i18n="tag.designSystems">Design systems</span>
+            <span class="tag" data-i18n="tag.prototyping">Prototyping</span>
+            <span class="tag" data-i18n="tag.usability">Usability testing</span>
+            <span class="tag" data-i18n="tag.accessibility">Accessibility</span>
+            <span class="tag" data-i18n="tag.handoff">Dev handoff</span>
+          </div>
+        </div>
+        <div class="panel skill-card">
+          <div class="skill-card-title" data-i18n="skills.graphic">Graphic design</div>
+          <div class="tag-row">
+            <span class="tag" data-i18n="tag.brandIdentity">Brand identity</span>
+            <span class="tag" data-i18n="tag.logoDesign">Logo design</span>
+            <span class="tag" data-i18n="tag.palettes">Colour palettes</span>
+            <span class="tag" data-i18n="tag.typography">Typography</span>
+            <span class="tag" data-i18n="tag.packaging">Packaging</span>
+            <span class="tag" data-i18n="tag.stationery">Stationery</span>
+            <span class="tag">Mockups</span>
+          </div>
+        </div>
+        <div class="panel skill-card">
+          <div class="skill-card-title" data-i18n="skills.tools">Tools</div>
+          <div class="tag-row">
+            <span class="tag">Figma</span>
+            <span class="tag">Framer</span>
+            <span class="tag">Illustrator</span>
+            <span class="tag">Photoshop</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule" data-reveal>
+
+  <section id="work" data-reveal class="section content" data-screen-label="Work">
+    <div class="work-inner">
+      <div class="work-heading">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="work.eyebrow">Selected work</span>
+          <h2 class="section-title" data-i18n="work.title">Projects</h2>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter projects by category" data-i18n-attr="aria-label:work.filterLabel">
+          <button type="button" class="tag tag-selected" data-filter="all" aria-pressed="true" data-i18n="work.all">All</button>
+          <button type="button" class="tag" data-filter="web" aria-pressed="false" data-i18n="tag.webDesign">Web design</button>
+          <button type="button" class="tag" data-filter="product" aria-pressed="false" data-i18n="tag.productDesign">Product design</button>
+          <button type="button" class="tag" data-filter="brand" aria-pressed="false" data-i18n="tag.branding">Branding</button>
+        </div>
+      </div>
+
+      <div class="work-grid">
+        <article class="panel work-card" data-category="product">
+          <div class="work-image-frame">
+            <div class="work-image tv" data-tv="scroll">
+              <img src="assets/work/peak-fit.jpg" width="1600" height="1000" alt="PEAK FIT logo beside a grid of app screens: community feed, daily planner, workout list and running tracker" data-i18n-attr="alt:peak.alt" loading="lazy">
+            </div>
+            <div class="work-marker">
+              <span class="discipline" data-i18n="tag.mobileApp">Mobile app</span>
+              <span class="year">2025</span>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-row">
+              <h3 class="work-title">PEAK FIT</h3>
+              <a class="work-meta" href="https://www.behance.net/gallery/231103209/PEAK-FIT-Gym-app-Personal-Project" target="_blank" rel="noopener">
+                Behance
+                <span class="icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </a>
+            </div>
+            <p class="work-desc" data-i18n="peak.desc">A personal project: a gym app for planning the week, logging sets and weights, and tracking cardio, with a community feed to keep people coming back. Logo and interface designed in Figma.</p>
+            <div class="tag-row">
+              <span class="tag" data-i18n="tag.productDesign">Product design</span>
+              <span class="tag" data-i18n="tag.mobileApp">Mobile app</span>
+              <span class="tag">Figma</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel work-card" data-category="product">
+          <div class="work-image-frame">
+            <div class="work-image tv" data-tv="scroll">
+              <img src="assets/work/classily.jpg" width="1600" height="1000" alt="Classily logo: a purple app icon of an open book, with the Classily wordmark beneath" data-i18n-attr="alt:classily.alt" loading="lazy">
+            </div>
+            <div class="work-marker">
+              <span class="discipline" data-i18n="tag.webApp">Web app</span>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-row">
+              <h3 class="work-title">Classily</h3>
+              <span class="work-meta" data-i18n="work.inProgress">In progress</span>
+            </div>
+            <p class="work-desc" data-i18n="classily.desc">A class manager for language academies: attendance in a few taps, a weighted gradebook that does the math, and end-of-cycle reports drafted from each student's data for staff to approve. Web and mobile, light and dark.</p>
+            <div class="tag-row">
+              <span class="tag" data-i18n="tag.productDesign">Product design</span>
+              <span class="tag" data-i18n="tag.webApp">Web app</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel work-card" data-category="web">
+          <div class="work-image-frame">
+            <div class="work-image tv" data-tv="scroll">
+              <img src="assets/work/adexsus.jpg" width="1600" height="1000" alt="Adexsus logo: the adexsus wordmark with three rising teal and green bars" data-i18n-attr="alt:adexsus.alt" loading="lazy">
+            </div>
+            <div class="work-marker">
+              <span class="discipline" data-i18n="tag.webDesign">Web design</span>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-row">
+              <h3 class="work-title">Adexsus</h3>
+              <a class="work-meta" href="https://numerous-feedback-582774.framer.app/" target="_blank" rel="noopener">
+                <span data-i18n="work.liveSite">Live site</span>
+                <span class="icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </a>
+            </div>
+            <p class="work-desc" data-i18n="adexsus.desc">A landing site for a cybersecurity company, designed and built in Framer. Structure, copy hierarchy and motion, shipped as a live site.</p>
+            <div class="tag-row">
+              <span class="tag" data-i18n="tag.webDesign">Web design</span>
+              <span class="tag">Framer</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel work-card" data-category="brand">
+          <div class="work-image-frame">
+            <div class="work-image tv" data-tv="scroll">
+              <img src="assets/work/los-laguneros.jpg" width="1362" height="851" alt="Los Laguneros Golf Club logo over a golf glove, cap, club and tees on grass" data-i18n-attr="alt:laguneros.alt" loading="lazy">
+            </div>
+            <div class="work-marker">
+              <span class="discipline" data-i18n="tag.branding">Branding</span>
+              <span class="year">2024</span>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-row">
+              <h3 class="work-title">Los Laguneros Golf Club</h3>
+              <a class="work-meta" href="https://www.behance.net/gallery/199891021/Los-Laguneros-Golf-Club" target="_blank" rel="noopener">
+                Behance
+                <span class="icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </a>
+            </div>
+            <p class="work-desc" data-i18n="laguneros.desc">Identity for a golf community that brings players of every level together: logo, colour palette, and the mark applied to caps, polos and stationery.</p>
+            <div class="tag-row">
+              <span class="tag" data-i18n="tag.branding">Branding</span>
+              <span class="tag">Logo</span>
+              <span class="tag">Illustrator</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel work-card" data-category="brand">
+          <div class="work-image-frame">
+            <div class="work-image tv" data-tv="scroll">
+              <img src="assets/work/rosario-pantaleon.jpg" width="1200" height="750" alt="Rosario Pantaleón monogram debossed on textured grey-blue paper" data-i18n-attr="alt:rosario.alt" loading="lazy">
+            </div>
+            <div class="work-marker">
+              <span class="discipline" data-i18n="tag.branding">Branding</span>
+              <span class="year">2024</span>
+            </div>
+          </div>
+          <div class="work-body">
+            <div class="work-row">
+              <h3 class="work-title">Rosario Pantaleón</h3>
+              <a class="work-meta" href="https://www.behance.net/gallery/199326539/Rosario-Pantaleon-Brand" target="_blank" rel="noopener">
+                Behance
+                <span class="icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+              </a>
+            </div>
+            <p class="work-desc" data-i18n="rosario.desc">Identity for a fine-embroidery studio: a monogram, a navy and clay palette, and the system carried through tags, business cards, packaging and signage.</p>
+            <div class="tag-row">
+              <span class="tag" data-i18n="tag.branding">Branding</span>
+              <span class="tag" data-i18n="tag.monogram">Monogram</span>
+              <span class="tag" data-i18n="tag.packaging">Packaging</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule" data-reveal>
+
+  <section id="process" data-reveal class="section content" data-screen-label="Process">
+    <div class="process-inner">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="process.eyebrow">How I work</span>
+        <h2 class="section-title" data-i18n="process.title">Four steps, no mystery</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="process-num">01</div>
+          <div class="process-title" data-i18n="process.s1">Understand</div>
+          <p class="process-copy" data-i18n="process.s1copy">Talk to the people who use it and the people who build it. Write down what the product has to get right.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">02</div>
+          <div class="process-title" data-i18n="process.s2">Structure</div>
+          <p class="process-copy" data-i18n="process.s2copy">Flows and wireframes first. Cheap to argue about, cheap to throw away, and it settles the hard decisions early.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">03</div>
+          <div class="process-title" data-i18n="process.s3">Design</div>
+          <p class="process-copy" data-i18n="process.s3copy">Interface, states, edge cases and a component set, so the tenth screen costs less than the first.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">04</div>
+          <div class="process-title" data-i18n="process.s4">Ship &amp; check</div>
+          <p class="process-copy" data-i18n="process.s4copy">Hand off, sit with the build, then test with real users and fix what the mockups could not predict.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule" data-reveal>
+
+  <section id="contact" data-reveal class="section content" data-screen-label="Contact">
+    <span class="eyebrow" data-i18n="contact.eyebrow">Available for new work</span>
+    <div class="contact-head">
+      <h2 class="contact-title" data-i18n="contact.title">Got an idea that needs designing?</h2>
+      <p class="contact-copy" data-i18n="contact.copy">Tell me what you are building and where it gets confusing. I reply in English or Spanish, usually within a day.</p>
+    </div>
+    <div class="contact-actions">
+      <a href="mailto:alexmontasp@gmail.com?subject=Project%20enquiry" class="btn btn-solid btn-lg" data-i18n="contact.email" data-i18n-attr="href:contact.mailto">Email me</a>
+      <a href="assets/Alejandro-Montas-CV.pdf" id="cv" download class="btn btn-outline btn-lg" data-i18n="contact.cv">Download CV</a>
+    </div>
+    <div class="contact-alt">
+      <span class="contact-address">alexmontasp@gmail.com</span>
+      <button type="button" class="icon-btn" id="copy-email" data-email="alexmontasp@gmail.com" aria-label="Copy email address" title="Copy email address" data-copied="Email address copied" data-i18n-attr="aria-label:contact.copyLabel;title:contact.copyLabel;data-copied:contact.copied">
+        <span class="icon icon-copy" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></span>
+        <span class="icon icon-check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+      </button>
+      <span class="contact-sep" aria-hidden="true"></span>
+      <a href="https://www.linkedin.com/in/amontasp/" target="_blank" rel="noopener" class="contact-linkedin">
+        <span data-i18n="contact.linkedin">Or message me on LinkedIn</span>
+        <span class="icon icon-sm" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+      </a>
+      <span class="visually-hidden" id="copy-status" aria-live="polite"></span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" data-reveal>
+  <div class="content footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo" src="assets/logo-full.png" width="383" height="93" alt="Alejandro Montas">
+      <span class="footer-copy">© 2026 Alejandro Montas</span>
+    </div>
+    <div class="footer-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="https://www.behance.net/alexmontas" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.linkedin.com/in/amontasp/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

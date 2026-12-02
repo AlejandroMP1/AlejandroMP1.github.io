@@ -1,0 +1,8 @@
+:root{
+--space-3xs:2px;--space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:32px;--space-2xl:48px;--space-3xl:64px;--space-4xl:96px;--space-5xl:128px;
+--gutter-page:48px;--gutter-page-wide:64px;
+--measure-prose:66ch;--measure-narrow:44ch;
+--width-content:1180px;--width-rail:232px;
+--control-h-sm:30px;--control-h-md:38px;--control-h-lg:46px;
+--control-pad-sm:0 12px;--control-pad-md:0 18px;--control-pad-lg:0 24px
+}
