@@ -541,6 +541,17 @@ a.work-meta:hover { color: var(--text-link-hover); }
 .icon-btn.is-copied .icon-copy { display: none; }
 .icon-btn.is-copied .icon-check { display: inline-block; }
 .icon-btn.is-copied { color: var(--signal-positive); }
+/* Light / dark switch in the nav: a moon in light mode, a sun in dark mode.
+   Its screen-reader label says what a click will do. */
+.theme-toggle .icon { width: 16px; height: 16px; }
+.theme-toggle .icon-sun,
+.theme-toggle .theme-to-light { display: none; }
+[data-theme="dark"] .theme-toggle .icon-moon,
+[data-theme="dark"] .theme-toggle .theme-to-dark { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: inline-block; }
+[data-theme="dark"] .theme-toggle .theme-to-light { display: inline; }
+html:not(.js) .theme-toggle { display: none; } /* needs script.js to work */
+
 .contact-sep { width: 1px; height: 16px; background: var(--border-hairline); margin: 0 var(--space-xs); }
 .contact-linkedin { display: inline-flex; align-items: center; gap: var(--space-2xs); }
 
@@ -609,3 +620,51 @@ a.work-meta:hover { color: var(--text-link-hover); }
   .contact-sep { display: none; }
   .footer-inner { flex-direction: column; align-items: flex-start; gap: var(--space-lg); }
 }
+
+/* ---------- dark theme ----------
+   Set by data-theme="dark" on <html> (see the head script and the nav's
+   theme switch). It swaps the semantic tokens (--surface-*, --text-*,
+   --border-*), so every component follows without rules of its own. Still
+   monochrome: greys do the work, the blue only marks selection and links. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface-page: #121314;
+  --surface-panel: #1A1B1D;
+  --surface-sunken: #0E0F10;
+  --surface-field: #1A1B1D;
+  --surface-hover: #222427;
+  --surface-selected: #16263A;
+  --surface-inverse: #ECEDEE; /* solid buttons turn light */
+  --surface-marker: #ECEDEE;
+
+  --text-primary: #ECEDEE;
+  --text-secondary: #A3A6AB;
+  --text-tertiary: #7D8085;
+  --text-disabled: #4A4D52;
+  --text-inverse: #121314;
+  --text-link: #7FB0E3;
+  --text-link-hover: #A9CBEE;
+
+  --border-hairline: #2C2E31;
+  --border-hairline-soft: #232528;
+  --border-strong: #B9BBBE;
+  --border-focus: #7FB0E3;
+
+  /* raw scale values the site uses directly */
+  --grey-150: #1A1B1D;        /* portrait frame and image wells */
+  --grey-400: #5C5F64;        /* project years */
+  --accent-100: #2B4C70;      /* selected borders */
+  --accent-500: #7FB0E3;      /* active nav item */
+  --accent-700: #A9CBEE;      /* selected text */
+  --signal-positive: #79B48A; /* copied check */
+
+  --focus-ring: 0 0 0 2px var(--surface-page), 0 0 0 3px var(--border-focus);
+  --overlay-veil: rgba(18, 19, 20, .72);
+}
+/* Solid buttons are light here, so pressing goes to pure white. */
+[data-theme="dark"] .btn-solid:hover { background: #FFFFFF; border-color: #FFFFFF; }
+/* The logo PNGs are dark ink; flip them to light. */
+[data-theme="dark"] .brand img,
+[data-theme="dark"] .footer-logo { filter: invert(1); }
+[data-theme="dark"] ::selection { background: #2B4C70; color: #FFFFFF; }

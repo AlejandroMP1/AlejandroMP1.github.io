@@ -24,6 +24,8 @@
     "nav.contact": "Contacto",
     "nav.menu": "Abrir o cerrar el menú",
     "lang.label": "Idioma",
+    "theme.toDark": "Cambiar a modo oscuro",
+    "theme.toLight": "Cambiar a modo claro",
 
     "hero.eyebrow": "Diseño UX/UI y gráfico",
     "hero.name": "Soy <strong>Alejandro Montas</strong><span class=\"visually-hidden\">, diseñador UX/UI</span>",

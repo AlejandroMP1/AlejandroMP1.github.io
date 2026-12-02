@@ -29,6 +29,17 @@
 <link rel="stylesheet" href="styles.css">
 <script>
   document.documentElement.classList.add("js");
+  // Pick light or dark before the page paints, so it never flashes the wrong
+  // one: the visitor's own choice from a previous visit, else their system's.
+  (function () {
+    var theme = null;
+    try { theme = localStorage.getItem("theme"); } catch (e) {}
+    if (theme !== "light" && theme !== "dark") {
+      theme = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    document.documentElement.setAttribute("data-theme", theme);
+    if (theme === "dark") document.querySelector('meta[name="theme-color"]').content = "#121314";
+  })();
   // Sections start hidden for their entrance animation. If script.js never
   // runs, show everything after 3s so the page is not left blank.
   window.__revealFallback = setTimeout(function () {
@@ -49,6 +60,12 @@
       <a href="#cv" data-nav="cv" class="nav-link" data-i18n="nav.cv">CV</a>
     </nav>
     <div class="nav-right">
+      <button type="button" class="icon-btn theme-toggle" id="theme-toggle">
+        <span class="visually-hidden theme-to-dark" data-i18n="theme.toDark">Switch to dark mode</span>
+        <span class="visually-hidden theme-to-light" data-i18n="theme.toLight">Switch to light mode</span>
+        <span class="icon icon-moon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+        <span class="icon icon-sun" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+      </button>
       <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
         <button type="button" class="lang-option is-active" data-lang="en" aria-pressed="true" aria-label="English" lang="en">EN</button>
         <button type="button" class="lang-option" data-lang="es" aria-pressed="false" aria-label="Español" lang="es">ES</button>

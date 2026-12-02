@@ -58,6 +58,33 @@
     });
   }
 
+  // Light / dark switch. The head script in index.html sets the starting
+  // theme; a click flips it and remembers the choice for the next visit.
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("theme-toggle");
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const setTheme = (theme) => {
+    root.setAttribute("data-theme", theme);
+    if (themeColor) themeColor.content = theme === "dark" ? "#121314" : "#F2F3F4";
+  };
+  const savedTheme = () => {
+    try { return localStorage.getItem("theme"); } catch (e) { return null; }
+  };
+  if (themeBtn) {
+    themeBtn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      setTheme(next);
+      try { localStorage.setItem("theme", next); } catch (e) { /* still switches for this visit */ }
+    });
+  }
+  // Until the visitor picks one, follow their system if it changes.
+  const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+  if (systemDark.addEventListener) {
+    systemDark.addEventListener("change", (e) => {
+      if (!savedTheme()) setTheme(e.matches ? "dark" : "light");
+    });
+  }
+
   // Work filter
   const filterButtons = document.querySelectorAll("[data-filter]");
   const workCards = document.querySelectorAll(".work-card");
