@@ -544,12 +544,13 @@ a.work-meta:hover { color: var(--text-link-hover); }
 /* Light / dark switch in the nav: a moon in light mode, a sun in dark mode.
    Its screen-reader label says what a click will do. */
 .theme-toggle .icon { width: 16px; height: 16px; }
-/* Hover thickens the icon instead of showing a square; the square only
-   appears while the button is being pressed. */
+/* No square behind the icon, ever: on hover and press the icon itself gets
+   darker (lighter in dark mode) and thicker. */
 .theme-toggle svg { transition: stroke-width var(--dur-fast) var(--ease-standard); }
-.theme-toggle:hover { background: transparent; color: var(--text-primary); }
-.theme-toggle:hover svg { stroke-width: 2.25; }
-.theme-toggle:active { background: var(--surface-hover); }
+.theme-toggle:hover,
+.theme-toggle:active { background: transparent; color: var(--text-primary); }
+.theme-toggle:hover svg,
+.theme-toggle:active svg { stroke-width: 2.25; }
 .theme-toggle .icon-sun,
 .theme-toggle .theme-to-light { display: none; }
 [data-theme="dark"] .theme-toggle .icon-moon,
